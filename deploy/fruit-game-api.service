@@ -1,0 +1,17 @@
+[Unit]
+Description=Fruit Game Flask API
+After=network.target mysql.service
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/home/wwwroot/game/server
+EnvironmentFile=/home/wwwroot/game/server/.env
+ExecStart=/opt/miniconda3/envs/fruit-game/bin/gunicorn --workers 2 --bind 127.0.0.1:8080 --timeout 60 app:app
+Restart=always
+RestartSec=3
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

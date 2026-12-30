@@ -1,0 +1,7 @@
+{
+  "pages": [
+    { "path": "pages/index/index", "style": { "navigationBarTitleText": "果果碰碰乐", "navigationBarBackgroundColor": "#fff4d8", "navigationBarTextStyle": "black" } },
+    { "path": "pages/privacy/index", "style": { "navigationBarTitleText": "隐私说明", "navigationBarBackgroundColor": "#fff4d8", "navigationBarTextStyle": "black" } }
+  ],
+  "globalStyle": { "backgroundColor": "#f5d99d", "navigationStyle": "default" }
+}

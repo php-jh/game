@@ -1,0 +1,11 @@
+node_modules/
+dist/
+admin/dist/
+server/node_modules/
+server/.env
+server/backups/
+server/uploads/
+logs/
+admin/.env
+unpackage/
+ocean_duel
